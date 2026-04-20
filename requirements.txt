@@ -1,0 +1,9 @@
+streamlit==1.32.0
+neo4j==5.18.0
+pypdf==4.2.0
+ollama==0.1.8
+sentence-transformers==2.6.1
+numpy==1.26.4
+pandas==2.2.2
+tqdm==4.66.2
+python-dotenv==1.0.1
